@@ -1,0 +1,12 @@
+{
+ "coverage-map": {
+  "commit": "56109fbd495f8b42d9e48b9452cd78bd86c01822",
+  "created": 1797032683,
+  "run": "48860718084"
+ },
+ "shadow": {
+  "commit": "56109fbd495f8b42d9e48b9452cd78bd86c01822",
+  "created": 1797039043,
+  "run": "48860718084"
+ }
+}
